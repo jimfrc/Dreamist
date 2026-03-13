@@ -1,0 +1,8 @@
+{
+  "name": "梦镜 AI - 梦核短片生成器",
+  "description": "一句话入梦，AI 为你拍一部专属梦核短片。支持梦境可视化与沉浸式世界观构建。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
